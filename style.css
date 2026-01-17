@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+p {
+  margin: 0%;
+  align-items: center;
+  color: red;
+  font-size: 50px;
+  justify-content: center;
+  padding: 50px;
+
+  display: flex;
+  text-shadow: 2px 2px 2px black;
+}
+
+.images {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  height: 5000px;
+  background-image: url("./Trio-angry-birds.png"), url("./front_sky.png"),
+    url("./middle_sky.png"), url("./back_sky.png"), url("./under_back_sky.png"),
+    url("./front_grass.png"), url("./middle_grass.png"), url("./back_grass.png"),
+    linear-gradient(
+      0deg,
+      rgba(235, 227, 178, 1) 27%,
+      rgb(243, 211, 151) 91%,
+      rgb(233, 202, 144) 100%
+    );
+  background-repeat: no-repeat;
+  background-size: contain, contain, contain, contain, contain, contain, contain,
+    contain, contain;
+  background-position: bottom, top, top, top, top, bottom, bottom, bottom,
+    center;
+}
+
+.hidden {
+  display: none;
+}
+
+.bckdr {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 0.23) 0%,
+    rgba(87, 199, 133, 0.22) 50%,
+    rgba(237, 221, 83, 0.31) 100%
+  );
+  width: 100vw;
+  height: 100vh;
+  opacity: 0;
+  transition-duration: 1000ms;
+}
+
+.model {
+  width: 400px;
+  height: 300px;
+  background-color: aquamarine;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%) rotateY(90deg);
+  box-shadow: 7px 7px black;
+  border-radius: 45px;
+  transition-duration: 1000ms;
+  overflow: hidden;
+}
+.close {
+  border-radius: 30px;
+  background-color: brown;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual {
+  opacity: 1;
+}
+
+.modvi {
+  transform: translateX(-50%) translateY(-50%) rotateY(0deg);
+}
